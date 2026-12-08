@@ -28,7 +28,7 @@ Demo project by Procesto, built and tested on test contacts in the CRM. Good fit
 4. **Clean data.** During the call the assistant confirms the name and e-mail and writes them to the lead card right away.
 5. **Full transcript.** After the call, the conversation with speakers and timestamps is saved to a document, and the link goes to the lead card.
 
-The client is told that they are speaking with an AI assistant, as required by the EU AI Act. The manager reads the transcript and joins where a person is needed.
+The assistant says in its first message that the client is speaking with an AI assistant, as Article 50 of the EU AI Act requires. The manager reads the transcript and joins where a person is needed.
 
 ## Before / after
 
@@ -38,6 +38,15 @@ The client is told that they are speaking with an AI assistant, as required by t
 | When | postponed | during working hours, every 30 min |
 | Call record | a short note or nothing | full transcript on the card |
 | Client data | with errors or empty | confirmed during the call |
+
+## Results on test data
+
+| Metric | Result |
+| --- | --- |
+| Test calls | 20 |
+| Connected (person answered, dialogue started) | 18 of 20 (90%) |
+| Transcript saved to the CRM | 18 of 18 |
+| Contact details recognised correctly | 17 of 18 (≈94%) |
 
 ## Under the hood
 
@@ -80,7 +89,7 @@ Each workflow carries notes on the canvas that explain every step.
 
 The workflow files and assistant scripts are not published. To hear a demo call, or to get it set up for your CRM and your call script:
 
-→ **[Fill in a short brief](https://tally.so/r/J1lLxK?utm_source=github&utm_medium=repo&utm_campaign=portfolio&utm_content=ai-voice-first-call)** · [Full case study](https://super-kettle-5ea.notion.site/41d396519ffa819b8289f7d27dd4be89) · [procesto.eu](https://procesto.eu)
+→ **[Fill in a short brief](https://tally.so/r/e5aaG0?utm_source=github&utm_medium=repo&utm_campaign=portfolio&utm_content=ai-voice-first-call)** · [Full case study](https://super-kettle-5ea.notion.site/41f396519ffa817694a1f1ba163360f2) · [procesto.eu](https://procesto.eu)
 
 ---
 
